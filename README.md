@@ -9,15 +9,15 @@ A Claude Code skill that runs the full Petrichor Diagnostic Track — sequencing
 ## Install
 
 ```
-claude install github:petrichorprojects/petrichor-track-diagnostic
+git clone https://github.com/petrichorprojects/petrichor-track-diagnostic ~/.claude/skills/track-diagnostic
 ```
 
 > Note: This meta-command requires all three individual skills to also be installed.
 
 ```
-claude install github:petrichorprojects/petrichor-belief-stress-test
-claude install github:petrichorprojects/petrichor-tam-lie-detector
-claude install github:petrichorprojects/petrichor-relevancy-audit
+git clone https://github.com/petrichorprojects/petrichor-belief-stress-test ~/.claude/skills/belief-stress-test
+git clone https://github.com/petrichorprojects/petrichor-tam-lie-detector ~/.claude/skills/tam-lie-detector
+git clone https://github.com/petrichorprojects/petrichor-relevancy-audit ~/.claude/skills/relevancy-audit
 ```
 
 ## Run
